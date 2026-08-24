@@ -94,7 +94,7 @@ export default function Home() {
 
       <section className="process-grid page-shell">
         <article className="process-card process-photo-card">
-          <img src="/images/process-v2.webp" alt="Graze and Gather attendant serving a guest from the cart" />
+          <img src="/images/process-v2.webp" width="1448" height="1086" loading="lazy" decoding="async" alt="Graze and Gather attendant serving a guest from the cart" />
           <div className="process-overlay"><h3>The cart comes to the party.</h3></div>
         </article>
         <article className="process-card process-text-card">
@@ -114,7 +114,7 @@ export default function Home() {
         </div>
         <div className="page-shell menu-layout">
           <div className="menu-photo-wrap">
-            <img src="/images/menu-v2.webp" alt="Twelve charcuterie choices arranged on a mobile cart" />
+            <img src="/images/menu-v2.webp" width="1448" height="1086" loading="lazy" decoding="async" alt="Twelve charcuterie choices arranged on a mobile cart" />
           </div>
           <div className="menu-groups">
             {menuGroups.map((group) => (
@@ -135,15 +135,15 @@ export default function Home() {
         </div>
         <div className="experience-scroll page-shell">
           <article className="experience-card">
-            <img src="/images/classic-v2.webp" alt="Classic Graze ingredients arranged on the mobile cart" />
+            <img src="/images/classic-v2.webp" width="1122" height="1402" loading="lazy" decoding="async" alt="Classic Graze ingredients arranged on the mobile cart" />
             <div><h3>Classic Graze</h3><p>A colorful mix of meats, cheeses, produce, crunch, and something sweet.</p><a href={bookingUrl} target="_blank" rel="noreferrer">Ask about this experience <ArrowIcon /></a></div>
           </article>
           <article className="experience-card">
-            <img src="/images/kids-v2.webp" alt="Fresh kid friendly charcuterie ingredients" />
+            <img src="/images/kids-v2.webp" width="1122" height="1402" loading="lazy" decoding="async" alt="Fresh kid friendly charcuterie ingredients" />
             <div><h3>Kid Friendly Graze</h3><p>Familiar favorites and colorful choices for little guests with big opinions.</p><a href={bookingUrl} target="_blank" rel="noreferrer">Ask about this experience <ArrowIcon /></a></div>
           </article>
           <article className="experience-card">
-            <img src="/images/sundae-v2.webp" alt="Mobile ice cream sundae cart at a celebration" />
+            <img src="/images/sundae-v2.webp" width="1122" height="1402" loading="lazy" decoding="async" alt="Mobile ice cream sundae cart at a celebration" />
             <div><h3>Ice Cream Sundae Bar</h3><p>A sweet, interactive spin for weddings, parties, and celebration worthy moments.</p><a href={bookingUrl} target="_blank" rel="noreferrer">Ask about this experience <ArrowIcon /></a></div>
           </article>
         </div>
@@ -152,10 +152,10 @@ export default function Home() {
       <section className="gallery-section">
         <div className="gallery-title"><h2>Gather around.</h2><a href={instagramUrl} target="_blank" rel="noreferrer">Follow the cart on Instagram <ArrowIcon /></a></div>
         <div className="gallery-grid">
-          <figure className="gallery-large"><img src="/images/hero-v2.webp" alt="Guests enjoying a mobile charcuterie bar at an outdoor event" /></figure>
-          <figure><img src="/images/classic-v2.webp" alt="A colorful classic charcuterie spread" /></figure>
-          <figure><img src="/images/kids-v2.webp" alt="A kid friendly grazing board" /></figure>
-          <figure><img src="/images/sundae-v2.webp" alt="A mobile ice cream sundae bar" /></figure>
+          <figure className="gallery-large"><img src="/images/hero-v2.webp" width="1672" height="941" loading="lazy" decoding="async" alt="Guests enjoying a mobile charcuterie bar at an outdoor event" /></figure>
+          <figure><img src="/images/classic-v2.webp" width="1122" height="1402" loading="lazy" decoding="async" alt="A colorful classic charcuterie spread" /></figure>
+          <figure><img src="/images/kids-v2.webp" width="1122" height="1402" loading="lazy" decoding="async" alt="A kid friendly grazing board" /></figure>
+          <figure><img src="/images/sundae-v2.webp" width="1122" height="1402" loading="lazy" decoding="async" alt="A mobile ice cream sundae bar" /></figure>
         </div>
       </section>
 
